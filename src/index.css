@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Manrope", sans-serif;
+  outline: none;
+}
+
+/* Disable text selection for all elements */
+* {
+  user-select: none;              /* Standard */
+  -webkit-user-select: none;      /* Safari */
+  -ms-user-select: none;          /* IE/Edge Legacy */
+}
+
+/* Optionally, prevent text selection for specific pseudo-elements */
+::selection {
+  background: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scrollable-container {
+  overflow-x: auto;
+  white-space: nowrap;
+  cursor: grab;
+}
+
+.scrollable-container:active {
+  cursor: grabbing;
+}
+
+.scrollable-item {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.Toastify__toast-body {
+  background: transparent;
+}
+
+.Toastify__progress-bar--wrp {
+  opacity: 0;
+}
+
+.Toastify__toast {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.Toastify__close-button {
+  display: none;
+}
